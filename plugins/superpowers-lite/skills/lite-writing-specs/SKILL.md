@@ -15,7 +15,7 @@ If consequential architecture choices remain unresolved, stop and use `superpowe
 
 ## Resolve Only Material Unknowns
 
-Gather only the project context needed to understand existing behavior and contracts. Follow an established project pattern when it resolves the question. Use a reasonable default only for non-contractual details that do not materially affect observable behavior, scope, or public contracts.
+Gather only the project context needed to understand existing behavior and contracts. When changing existing behavior, trace the relevant paths and regression assertions within the available code scope until the affected contracts and acceptance criteria are clear, rather than relying on isolated grep matches. Follow an established project pattern when it resolves the question. Use a reasonable default only for non-contractual details that do not materially affect observable behavior, scope, or public contracts.
 
 Ask the user only when an unknown would materially change behavior, an architecture boundary, scope, a public contract, or acceptance criteria. Do not ask questions merely to fill a template.
 
@@ -69,7 +69,7 @@ Use the date on which the work item was first documented and a short lowercase k
 
 ## Stop at the Spec
 
-Before delivery, compare the Spec with the supplied requirements as well as checking internal consistency and unsupported implementation decisions. This author check does not require another reviewer or approval gate. On revision, update the effective clauses and affected acceptance criteria together; remove or clearly supersede obsolete instructions rather than relying on appended corrections. Use Git history for old wording unless preserving it serves a concrete need. Then stop.
+Before delivery, compare the Spec with the supplied requirements as well as checking internal consistency and unsupported implementation decisions. This author check does not require another reviewer or approval gate. On revision, update the effective clauses and affected acceptance criteria together; remove or clearly supersede obsolete instructions rather than relying on appended corrections, compare with the prior draft when available so established constraints are not dropped, and verify that each newly agreed requirement or confirmed finding is actually written into the body. If the same flow attracts repeated boundary patches across review rounds, stop layering exceptions and revisit the underlying behavior in the available code—returning unsettled design or state-ownership questions to `superpowers-lite:lite-brainstorming` rather than prescribing internal state here. Use Git history for old wording unless preserving it serves a concrete need. Then stop.
 
 Do not write an implementation plan, create tasks, implement code, design tests, perform verification, operate Git, dispatch workers, or request review.
 
