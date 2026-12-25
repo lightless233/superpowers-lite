@@ -1,0 +1,7 @@
+interface:
+  display_name: "Lite Gate"
+  short_description: "Manual read-only gate for external review triage and delegated code acceptance"
+  default_prompt: "Use $superpowers-lite:lite-gate to dispatch external audit/implementation or perform strict read-only triage and holistic code acceptance."
+
+policy:
+  allow_implicit_invocation: false

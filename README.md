@@ -301,6 +301,7 @@ Qoder 中的插件 Skill 使用插件限定名：
 | `lite-technical-writing` | 按 Diátaxis 编写和审阅技术文档，用 lite-unslop 整理中英文 |
 | `lite-testing` | 选择并运行有意义的行为测试或检查 |
 | `lite-verification` | 判断哪些新鲜证据足以支持完成声明 |
+| `lite-gate` | 手动触发的只读审阅与验收闸门，防越权改代码、防盲从打补丁并核对改动与未改动部分的关系 |
 | `lite-benchmark` | 在报告或采用一个量出来的性能数字之前检查它 |
 | `lite-blast-radius` | 查找改动在 diff 之外可能破坏的地方，并在便宜时证明其安全事实 |
 | `lite-arena` | 同一任务多候选竞赛，选底稿并手工整合，再验证 |
@@ -614,6 +615,10 @@ Verification 应足以支持声明，而不是默认追求最大范围。
 
 产出是短胶囊、带状态标签的工作线程、反复出现的问题，以及最有用的下一步。优先使用宿主提供的会话记录；Cursor 上可用其 transcript 路径。不依赖固定模型面板。只有一两份聊天时可直接搜索；用户已给完整状态说明时可跳过挖掘。也可以通过 `$superpowers-lite:lite-recall` 调用。
 
+### `lite-gate`
+
+仅在用户手动调用时触发（禁用隐式自动调用），用于派发外部审计/实现后的审阅意见处置与委派代码验收。强制保持严格只读（禁止验收时擅自修改代码、Spec 或 Plan）；处置外部审阅意见时先按根因归并，逐项直答是否构成上线必现恶性 bug，并从全局架构做减法检验而非顺手叠补丁；验收代码时不只盯 diff 本身，还核对改动部分与未改动部分的契约、复用与不变量关系，横向扫查同类共性根因，汇报后停下等待用户拍板。也可以通过 `$superpowers-lite:lite-gate` 调用。
+
 ### `lite-handoff`
 
 准备重置会话前，仅把同一工作流里聊天才有的拍板/否决决定、口头尾巴、踩坑和精确停点转交给新会话（不替代 Elephant/Goldfish 手动跨角色交接，也不向 `spec-clarity` 盲审泄露作者上下文）。写交接优先遵循用户指定路径，否则默认写入已被 `git check-ignore` 忽略的 `.runtime/handoff-<YYYYMMDD-HHMM>-<slug>.md`；若 `.runtime/` 未被忽略或要求不写文件，则直接输出到对话，严禁写 `AGENTS.md` 或已跟踪的 `HANDOFF.md`。正文控制在约 35 行以内（短则更佳，不凑字数），并附带含宿主调用提示的新会话开场词。
@@ -872,6 +877,7 @@ Superpowers Lite 本身不强制要求：
 │           ├── lite-technical-writing/
 │           ├── lite-testing/
 │           ├── lite-verification/
+│           ├── lite-gate/
 │           ├── lite-benchmark/
 │           ├── lite-blast-radius/
 │           ├── lite-arena/

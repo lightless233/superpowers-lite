@@ -301,6 +301,7 @@ Ask `lite-help` how to install Lite, pick a skill, or steer a workflow in progre
 | `lite-technical-writing` | Write and review technical documents with Diátaxis in any language. Use lite-unslop for Chinese and English |
 | `lite-testing` | Choose and run meaningful behavioral tests or checks |
 | `lite-verification` | Determine what fresh evidence supports a completion claim |
+| `lite-gate` | Manual read-only gate for external review triage and holistic delegated code acceptance |
 | `lite-benchmark` | Vet a measured performance number before reporting it or choosing from it |
 | `lite-blast-radius` | Find what a change can break outside the diff and prove the safety fact when cheap |
 | `lite-arena` | Run multi-candidate contests, pick a base, graft, and verify |
@@ -616,6 +617,10 @@ Use it before starting or resuming a topic to rebuild recent working context. Pi
 
 The output is a short capsule, status-tagged threads, recurring problems, and the single most useful next move. Prefer host-provided session history; on Cursor, use its transcript path. It does not depend on a fixed model panel. Search directly for one or two chats, and skip mining when the user already gave a full state capsule. You can also invoke `$superpowers-lite:lite-recall`.
 
+### `lite-gate`
+
+Manually invoked only (implicit model invocation disabled) for dispatching external audits/workers, triaging external review feedback, and accepting delegated code. Enforces a strict read-only boundary (never silently edits code, Specs, or Plans during review or acceptance); requires grouping review feedback by root cause, directly answering whether each issue is an inevitable severe bug on the main path, and checking architecture-level simplification before patching; during code acceptance, checks how changed code interacts with untouched code and sweeps the diff for shared root causes before stopping for the user's decision. You can also invoke `$superpowers-lite:lite-gate`.
+
 ### `lite-handoff`
 
 Transfer chat-only settled/rejected decisions, open tails, gotchas, and the exact stop point across a same-workflow session reset without leaving stale durable handoff docs behind (distinct from Elephant/Goldfish manual cross-role handoffs; never leak author context into blind `spec-clarity` reviews). When writing a handoff, honor an explicit user path first or default to a `.runtime/handoff-<YYYYMMDD-HHMM>-<slug>.md` file ignored via `git check-ignore` (falling back to inline chat output when `.runtime/` is not ignored or file-free output is requested), never write tracked `HANDOFF.md` or edit `AGENTS.md`, keep it concise (at most ~35 lines; shorter is fine), and return an opening prompt with host invocation guidance.
@@ -874,6 +879,7 @@ They are simply not part of the workflow unless they add clear value to the curr
 │           ├── lite-technical-writing/
 │           ├── lite-testing/
 │           ├── lite-verification/
+│           ├── lite-gate/
 │           ├── lite-benchmark/
 │           ├── lite-blast-radius/
 │           ├── lite-arena/
