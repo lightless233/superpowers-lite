@@ -1,6 +1,7 @@
 ---
 name: lite-teach
 description: "Load when the user wants a plain-language explanation to genuinely understand a subsystem or change ('teach me this', 'help me really understand X', '给我讲明白这块')."
+disable-model-invocation: true
 ---
 
 # Lite Teach

@@ -1,6 +1,7 @@
 ---
 name: lite-goldfish
 description: Use when the user selects the Goldfish role for independent Spec review, planning, implementation, or fixes in a manual cross-session workflow.
+disable-model-invocation: true
 ---
 
 # Lite Goldfish

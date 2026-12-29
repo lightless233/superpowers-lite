@@ -1,6 +1,7 @@
 ---
 name: lite-in-your-own-words
 description: Use when the user asks you to restate your understanding of their goals and the problem they want to solve.
+disable-model-invocation: true
 ---
 
 # Lite In Your Own Words

@@ -1,6 +1,7 @@
 ---
 name: lite-remote-recovery
 description: Use when diagnosing remote server connectivity, service failures, package update problems, or recovery after a restart or reboot. Keeps probe origins, failure stages, and recovery evidence distinct.
+disable-model-invocation: true
 ---
 
 # Remote Diagnosis and Recovery

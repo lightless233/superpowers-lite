@@ -1,6 +1,7 @@
 ---
 name: lite-handoff
 description: "Load when the user wants to hand off the current chat to a fresh session (writing a one-time handoff note) or pick up and clean up an existing handoff note in a new session ('写个交接', '开新对话前交接', '接手交接文档')."
+disable-model-invocation: true
 ---
 
 # Lite Handoff

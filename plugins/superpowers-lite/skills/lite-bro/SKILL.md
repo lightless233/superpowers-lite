@@ -1,6 +1,7 @@
 ---
 name: lite-bro
 description: Use when the user asks to restate your previous reply in plain language without jargon, such as "说人话" or "讲简单点".
+disable-model-invocation: true
 ---
 
 # Lite Bro

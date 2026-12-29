@@ -1,6 +1,7 @@
 ---
 name: lite-recall
 description: "Load when the user asks to recall recent work, rebuild working context across recent chats and Git/PR state, or find where they left off ('恢复上下文', '上次做到哪了')."
+disable-model-invocation: true
 ---
 
 # Lite Recall

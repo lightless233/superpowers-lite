@@ -1,6 +1,7 @@
 ---
 name: lite-how
 description: "Load for 'how does X work' ('这怎么跑的', '走读一下流程'), code walkthroughs before editing, and placement, ownership, or layering questions ('该放哪一层', '哪个模块负责'). Use lite-why for historical design reasons."
+disable-model-invocation: true
 ---
 
 # Lite How

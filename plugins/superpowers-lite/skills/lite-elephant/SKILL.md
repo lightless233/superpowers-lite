@@ -1,6 +1,7 @@
 ---
 name: lite-elephant
 description: Use when the user selects the Elephant role to write or revise a Spec, review a Plan, or review code in a manual cross-session workflow.
+disable-model-invocation: true
 ---
 
 # Lite Elephant

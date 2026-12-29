@@ -1,6 +1,7 @@
 ---
 name: lite-help
 description: "Load when the user asks how to install, configure, or use Superpowers Lite, which Lite skill to choose, or why a Lite workflow behaved a certain way."
+disable-model-invocation: true
 ---
 
 # Lite Help

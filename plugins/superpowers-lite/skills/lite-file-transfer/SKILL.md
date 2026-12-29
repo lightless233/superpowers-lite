@@ -1,6 +1,7 @@
 ---
 name: lite-file-transfer
 description: Use when uploading, downloading, or copying files between a local machine, remote servers, or artifact storage. Covers transport selection, overwrite behavior, integrity checks, and interpretation of available security scans.
+disable-model-invocation: true
 ---
 
 # File Transfer

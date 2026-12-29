@@ -4,4 +4,4 @@ interface:
   default_prompt: "Use $superpowers-lite:lite-maintaining-agents-md to audit the current project's root AGENTS.md and propose concise updates supported by project evidence."
 
 policy:
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false

@@ -1,6 +1,7 @@
 ---
 name: lite-remote-operations
 description: Use when executing administrative changes or commands on remote servers through SSH, a remote CLI, or an MCP integration. Covers target selection, privileges, secrets, and asynchronous execution; diagnosis and file transfers have separate skills.
+disable-model-invocation: true
 ---
 
 # Remote Operations

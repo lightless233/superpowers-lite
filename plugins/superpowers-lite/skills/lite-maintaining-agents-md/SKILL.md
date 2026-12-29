@@ -1,6 +1,7 @@
 ---
 name: lite-maintaining-agents-md
 description: Audit a project's root AGENTS.md or distill durable project instructions from the current session when the user requests AGENTS.md maintenance. A general recap or task completion does not authorize edits.
+disable-model-invocation: true
 ---
 
 # Lite AGENTS.md Maintenance

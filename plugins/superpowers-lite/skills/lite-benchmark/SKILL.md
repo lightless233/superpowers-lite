@@ -1,6 +1,7 @@
 ---
 name: lite-benchmark
 description: "Load BEFORE producing, reporting, comparing, or choosing from any measured speedup, slowdown, throughput, or latency number (including rough single-run estimates). Do not use for ordinary non-performance completion claims."
+disable-model-invocation: true
 ---
 
 # Lite Benchmark

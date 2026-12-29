@@ -1,6 +1,7 @@
 ---
 name: lite-ketchup
 description: "Load when the user asks for ketchup, a catch-up, or what changed in this chat since their last message and what decisions are waiting on them ('同步下进展', '刚改了啥', '有什么等我拍板')."
+disable-model-invocation: true
 ---
 
 # Lite Ketchup

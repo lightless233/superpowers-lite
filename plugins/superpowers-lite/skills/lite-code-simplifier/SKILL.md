@@ -1,6 +1,7 @@
 ---
 name: lite-code-simplifier
 description: Use for requested behavior-preserving code simplification or cleanup within specified code or a known task diff. Not a mandatory post-implementation step or a substitute for debugging, feature work, or performance optimization.
+disable-model-invocation: true
 ---
 
 # Lite Code Simplifier

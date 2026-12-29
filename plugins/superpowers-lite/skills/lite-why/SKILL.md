@@ -1,6 +1,7 @@
 ---
 name: lite-why
 description: "Load for 'why does X work this way' ('为什么这么设计', '这个阈值怎么来的'), design rationale, regressions, or postmortems traced from commits and PR history. Use lite-how for current runtime behavior."
+disable-model-invocation: true
 ---
 
 # Lite Why
