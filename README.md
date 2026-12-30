@@ -842,6 +842,12 @@ Superpowers Lite 本身不强制要求：
 │   ├── deep_explorer.toml             # 深度、跨组件的只读探索
 │   ├── worker.toml                    # 通用实现 worker
 │   └── reviewer.toml                  # 独立 review gate
+├── rules/                             # 可选的宿主专属条件规则（软链至宿主 rules 目录）
+│   └── gemini/                        # Gemini / Antigravity 条件规则（glob / model_decision）
+│       ├── frontend-guidelines.md
+│       ├── external-review-and-acceptance.md
+│       ├── worker-handoff-playbooks.md
+│       └── security-communication.md
 ├── kimi.plugin.json                  # Kimi Code manifest
 ├── package.json                      # Pi package manifest
 ├── plugins/
@@ -902,7 +908,7 @@ Superpowers Lite 本身不强制要求：
 
 每个 Skill 的 `SKILL.md` 由各宿主共用。Skill 不依赖 top-level `agents/`：这些文件只是支持它们的 Codex 环境可选使用的加速配置。各 Skill 内的 `agents/openai.yaml` 提供 Codex 专用的界面元数据，其他平台会忽略这些辅助文件。
 
-`AGENTS.base.md`、`AGENTS.GPT.md` 与 `AGENTS.Gemini.md` 是供各宿主全局安装的独立工程规则模板，而非本仓库自身的项目规则：`AGENTS.base.md` 面向 Claude Code、Kimi、OpenCode、Pi 等通用模型宿主（例如安装至 `~/.claude/CLAUDE.md` 或 `~/.config/opencode/AGENTS.md`），`AGENTS.GPT.md` 针对 GPT / Codex 的执行与汇报特征做了专门强化（例如安装至 `~/.codex/AGENTS.md`），`AGENTS.Gemini.md` 则面向 Gemini / Antigravity 做了精简去重与反迎合强化（例如安装至 `~/.gemini/AGENTS.md`）。
+`AGENTS.base.md`、`AGENTS.GPT.md` 与 `AGENTS.Gemini.md` 是供各宿主全局安装的独立工程规则模板，而非本仓库自身的项目规则：`AGENTS.base.md` 面向 Claude Code、Kimi、OpenCode、Pi 等通用模型宿主（例如安装至 `~/.claude/CLAUDE.md` 或 `~/.config/opencode/AGENTS.md`），`AGENTS.GPT.md` 针对 GPT / Codex 的执行与汇报特征做了专门强化（例如安装至 `~/.codex/AGENTS.md`），`AGENTS.Gemini.md` 则面向 Gemini / Antigravity 做了精简去重与反迎合强化（例如安装至 `~/.gemini/AGENTS.md`，并可配合 `rules/gemini/*.md` 软链至 `~/.gemini/config/rules/` 按需加载）。
 
 ## 设计原则
 

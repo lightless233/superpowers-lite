@@ -844,6 +844,12 @@ They are simply not part of the workflow unless they add clear value to the curr
 │   ├── deep_explorer.toml             # Deep, cross-component exploration
 │   ├── worker.toml                    # General implementation worker
 │   └── reviewer.toml                  # Independent review gate
+├── rules/                             # Optional host-specific conditional rules (symlink to host rules dir)
+│   └── gemini/                        # Gemini / Antigravity conditional rules (glob / model_decision)
+│       ├── frontend-guidelines.md
+│       ├── external-review-and-acceptance.md
+│       ├── worker-handoff-playbooks.md
+│       └── security-communication.md
 ├── kimi.plugin.json                  # Kimi Code manifest
 ├── package.json                      # Pi package manifest
 ├── plugins/
@@ -904,7 +910,7 @@ They are simply not part of the workflow unless they add clear value to the curr
 
 Each Skill's `SKILL.md` is shared by all supported hosts. Skills do not depend on the top-level `agents/` directory; those files are optional accelerators for Codex environments that support them. The `agents/openai.yaml` files inside each Skill provide Codex-specific interface metadata and are ignored by the other platforms.
 
-`AGENTS.base.md`, `AGENTS.GPT.md`, and `AGENTS.Gemini.md` are standalone global instruction templates for host-level installation rather than project-local rules for this repository: install `AGENTS.base.md` for general hosts such as Claude Code, Kimi, OpenCode, or Pi (for example `~/.claude/CLAUDE.md` or `~/.config/opencode/AGENTS.md`), install `AGENTS.GPT.md` for GPT / Codex hosts (for example `~/.codex/AGENTS.md`), and install `AGENTS.Gemini.md` for compact, anti-sycophancy-tuned Gemini / Antigravity hosts (for example `~/.gemini/AGENTS.md`).
+`AGENTS.base.md`, `AGENTS.GPT.md`, and `AGENTS.Gemini.md` are standalone global instruction templates for host-level installation rather than project-local rules for this repository: install `AGENTS.base.md` for general hosts such as Claude Code, Kimi, OpenCode, or Pi (for example `~/.claude/CLAUDE.md` or `~/.config/opencode/AGENTS.md`), install `AGENTS.GPT.md` for GPT / Codex hosts (for example `~/.codex/AGENTS.md`), and install `AGENTS.Gemini.md` for compact, anti-sycophancy-tuned Gemini / Antigravity hosts (for example `~/.gemini/AGENTS.md`, optionally paired with `rules/gemini/*.md` symlinked into `~/.gemini/config/rules/`).
 
 ## Design Principles
 
