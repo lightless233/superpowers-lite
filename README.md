@@ -847,7 +847,7 @@ Superpowers Lite 本身不强制要求：
 │   ├── worker.toml                    # 通用实现 worker
 │   └── reviewer.toml                  # 独立 review gate
 ├── rules/                             # 可选的宿主专属条件规则（软链至宿主 rules 目录）
-│   └── gemini/                        # Gemini / Antigravity 条件规则（glob / model_decision）
+│   └── gemini/                        # Gemini / Antigravity 条件规则（model_decision）
 │       ├── frontend-guidelines.md
 │       ├── external-review-and-acceptance.md
 │       ├── worker-handoff-playbooks.md

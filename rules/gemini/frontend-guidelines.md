@@ -1,6 +1,6 @@
 ---
-trigger: glob
-globs: "**/*.vue, **/*.tsx, **/*.jsx, **/*.html, **/*.css, **/*.scss"
+trigger: model_decision
+description: 编写、修改或评审前端 UI 组件、页面布局、样式表或交互文案（如 .vue、.tsx、.jsx、.html、.css、.scss）时加载。
 ---
 
 # Frontend Development Guidelines

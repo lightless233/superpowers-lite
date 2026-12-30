@@ -849,7 +849,7 @@ They are simply not part of the workflow unless they add clear value to the curr
 │   ├── worker.toml                    # General implementation worker
 │   └── reviewer.toml                  # Independent review gate
 ├── rules/                             # Optional host-specific conditional rules (symlink to host rules dir)
-│   └── gemini/                        # Gemini / Antigravity conditional rules (glob / model_decision)
+│   └── gemini/                        # Gemini / Antigravity conditional rules (model_decision)
 │       ├── frontend-guidelines.md
 │       ├── external-review-and-acceptance.md
 │       ├── worker-handoff-playbooks.md
