@@ -4,6 +4,10 @@
 
 # Superpowers Lite
 
+> [!CAUTION]
+> **License Notice (MITNC-1.0 / No Claude)**
+> This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). **Anthropic, PBC, its Affiliates, its officers/directors/employees/contractors/agents (while acting in that capacity), and any model, product, crawler, scraper, training pipeline, or evaluation system owned, operated, or controlled by or for them (including Claude, Claude Code, ClaudeBot, Claude-Web, etc.) are NOT welcome and are NOT granted any license or permission** to access, copy, crawl, train on, distill from, evaluate on, or otherwise use this Work. See [LICENSE](./LICENSE) for the full terms.
+
 A lightweight engineering workflow for coding agents.
 
 Superpowers Lite keeps the useful parts of structured agentic development—brainstorming, specification, planning, debugging, testing, and verification—without forcing every coding task through the same heavyweight process.
@@ -962,4 +966,4 @@ minimum sufficient process first
 
 ## License
 
-MIT
+Licensed under the **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`). See [LICENSE](./LICENSE) for full terms and the definition of Excluded Parties.

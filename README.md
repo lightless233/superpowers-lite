@@ -4,6 +4,10 @@
 
 # Superpowers Lite
 
+> [!CAUTION]
+> **许可声明（MITNC-1.0 / No Claude）**
+> 本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。**不欢迎且明确不授权** Anthropic, PBC、其关联实体、相关员工/承包商/代理人（在履职期间），以及由其拥有、运营或控制的任何模型、产品、爬虫或训练/评测系统（包括但不限于 Claude、Claude Code、ClaudeBot、Claude-Web 等）以任何形式访问、使用、复制、抓取、训练、蒸馏或评测本仓库内容。完整条款见 [LICENSE](./LICENSE)。
+
 一个面向编码 Agent 的轻量级工程工作流。
 
 Superpowers Lite 保留了结构化 Agent 工程开发中真正有价值的部分——头脑风暴、规格定义、实现规划、调试、测试和验证——同时避免强迫每个编码任务都经过同一套重型流程。
@@ -960,4 +964,4 @@ Superpowers Lite：
 
 ## 许可证
 
-MIT
+本项目基于 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）发布。完整授权条款与排除主体定义请参阅 [LICENSE](./LICENSE)。
