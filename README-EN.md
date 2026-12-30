@@ -829,6 +829,7 @@ They are simply not part of the workflow unless they add clear value to the curr
 .
 ├── AGENTS.base.md                     # Global engineering instructions template (general models)
 ├── AGENTS.GPT.md                      # Global engineering instructions template (GPT / Codex)
+├── AGENTS.Gemini.md                   # Compact global engineering instructions template (Gemini / Antigravity)
 ├── .agents/
 │   └── plugins/
 │       └── marketplace.json          # Codex marketplace
@@ -903,7 +904,7 @@ They are simply not part of the workflow unless they add clear value to the curr
 
 Each Skill's `SKILL.md` is shared by all supported hosts. Skills do not depend on the top-level `agents/` directory; those files are optional accelerators for Codex environments that support them. The `agents/openai.yaml` files inside each Skill provide Codex-specific interface metadata and are ignored by the other platforms.
 
-`AGENTS.base.md` and `AGENTS.GPT.md` are standalone global instruction templates for host-level installation rather than project-local rules for this repository: install `AGENTS.base.md` for general hosts such as Claude Code, Gemini / Antigravity, Kimi, OpenCode, or Pi (for example `~/.claude/CLAUDE.md`, `~/.gemini/GEMINI.md`, or `~/.config/opencode/AGENTS.md`), and install `AGENTS.GPT.md` for GPT / Codex hosts (for example `~/.codex/AGENTS.md`).
+`AGENTS.base.md`, `AGENTS.GPT.md`, and `AGENTS.Gemini.md` are standalone global instruction templates for host-level installation rather than project-local rules for this repository: install `AGENTS.base.md` for general hosts such as Claude Code, Kimi, OpenCode, or Pi (for example `~/.claude/CLAUDE.md` or `~/.config/opencode/AGENTS.md`), install `AGENTS.GPT.md` for GPT / Codex hosts (for example `~/.codex/AGENTS.md`), and install `AGENTS.Gemini.md` for compact, anti-sycophancy-tuned Gemini / Antigravity hosts (for example `~/.gemini/AGENTS.md`).
 
 ## Design Principles
 
